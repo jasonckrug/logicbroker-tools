@@ -1,5 +1,101 @@
 [
   {
+    "date": "2026-11-30",
+    "label": "Week of Nov 23 to Nov 29, 2026",
+    "articles": [
+      {
+        "title": "The holiday sales question: Should retailers let AI agents shop?",
+        "publisher": "InformationWeek",
+        "author": "Madeleine Streets",
+        "date": "2026-11-25",
+        "url": "https://www.informationweek.com/machine-learning-ai/the-holiday-sales-question-should-retailers-let-ai-agents-shop-",
+        "summary": "InformationWeek lays out the choice retail CIOs face this season: block outside agents, allow them selectively, or support specific interactions, with Forrester analysts noting that the volume of shoppers delegating purchases is still small and Walmart's Anjali Garg saying some agents already work through existing checkout flows. The piece argues retailers should separately verify the agent, the customer's permission and the payment authorization, and test holiday exceptions such as stockouts, expired promotions and changed delivery dates before letting agents transact.",
+        "tieback": "Garg's standard of the right product at the approved total with a delivery commitment the business can fulfill depends on accurate, machine-readable inventory and ship dates, which is hardest to guarantee on supplier-fulfilled SKUs and is where real-time order and inventory visibility across dropship partners becomes a prerequisite for agent access."
+      },
+      {
+        "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
+        "publisher": "CNBC",
+        "author": "",
+        "date": "2026-11-27",
+        "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+        "summary": "CNBC reports that agents from OpenAI, Meta, Google and others are hitting roadblocks this Black Friday, with Amazon blocking Meta's Muse and other retailers taking a middle path, such as Coach and Gap letting AI bots browse but not check out. It also notes that retailers including Best Buy now state in their terms of service that users are responsible for purchases their agents make.",
+        "tieback": "Retailers are choosing between browse-only and full checkout access for agents, and the ones that open checkout will need extended-aisle inventory and delivery promises from suppliers to be as reliable as first-party stock, since agent errors now land on the customer under the new terms."
+      },
+      {
+        "title": "Who Won Black Friday Conversions? AI in a Landslide",
+        "publisher": "CMSWire",
+        "author": "Dom Nicastro",
+        "date": "2026-11-28",
+        "url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
+        "summary": "Adobe's final Black Friday figures show AI-referred traffic to U.S. retail sites up 100% year over year on a record $13.1 billion online sales day, with those visits converting 68% better than non-AI traffic (up from 38% in 2025) and generating 126% more revenue per visit. CMSWire notes the caveats: Adobe does not disclose AI's share of total visits, counts only click-throughs from AI services, and most of the supporting data comes from vendors that sell AI tools.",
+        "tieback": "If AI-referred shoppers convert at this premium, the products agents can see and recommend with confident stock and delivery data get a disproportionate share of high-intent traffic, which raises the value of transactionable presence on LLMs and agents for marketplace and dropship SKUs, not only owned inventory."
+      },
+      {
+        "title": "AI tools help brands curb Black Friday deals, from clothes to skincare",
+        "publisher": "Reuters (via BNN Bloomberg)",
+        "author": "Danielle Kaye and Nicholas P. Brown",
+        "date": "2026-11-23",
+        "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/11/23/ai-tools-help-brands-curb-black-friday-deals-from-clothes-to-skincare/",
+        "summary": "Reuters reports that brands including Gap and Under Armour use AI pricing tools from vendors such as Impact Analytics and First Insight to manage inventory, recommend prices and decide when and how deeply to discount, with vendors saying the models often find promotions can be reduced (one skincare markdown cut from 40% to 30%) without hurting demand. Centric Market Intelligence data shows more sportswear products discounted over the past year but at shallower average markdowns, and experts flag regulatory and consumer-backlash risk around dynamic pricing.",
+        "tieback": "Markdown models are only as good as the inventory signal they read, so retailers running dropship assortment need supplier stock and sell-through data in the same feed as owned inventory, or the model will discount items that are actually scarce at the supplier and hold price on ones that are overstocked."
+      },
+      {
+        "title": "Best Buy taps AI platform for supplier insights",
+        "publisher": "Supply Chain Dive",
+        "author": "Kelly Stroh",
+        "date": "2026-11-23",
+        "url": "https://www.supplychaindive.com/news/best-buy-taps-ai-platform-for-supplier-insights/875211/",
+        "summary": "Best Buy joined Circana's Gateway program, using the AI-powered Liquid Data platform to combine its first-party data with Circana analytics so suppliers can see their sales performance and customer behavior in one place. The goal, per the release, is a shared view that lets Best Buy and its suppliers plan more effectively and measure what is working.",
+        "tieback": "Large retailers are treating supplier-facing performance data as a planning lever, and the same logic applies to dropship and 3P partners, where shared scorecards on fill rate, ship time and sell-through are how intelligent routing and supplier analytics translate into better partner decisions."
+      },
+      {
+        "title": "Procter & Gamble plans supply chain workforce cuts as automation expands",
+        "publisher": "Supply Chain Dive",
+        "author": "Antone Gonsalves",
+        "date": "2026-11-24",
+        "url": "https://www.supplychaindive.com/news/procter-gamble-plans-supply-chain-workforce-cuts-as-automation-expands/875533/",
+        "summary": "P&G plans to cut 20% to 30% of its product-supply workforce by 2030 as it scales autonomous production beyond the more than 15 sites already running it, targeting up to 20% productivity improvement and as much as $10 billion in productivity savings through fiscal 2030. In China, P&G built a platform that combines internal and external data to give real-time on-shelf visibility across 100,000 stores, which the company says enables faster decisions and more accurate forecasting.",
+        "tieback": "When the largest suppliers automate end to end and expect real-time shelf and order data from trading partners, retailers whose supplier connections still run on manual or batch processes become the slow link, which is the case for automated EDI and real-time order visibility on the retailer side."
+      },
+      {
+        "title": "Under Armour continues efforts to trim SKUs, lead times",
+        "publisher": "Supply Chain Dive",
+        "author": "Kelly Stroh",
+        "date": "2026-11-24",
+        "url": "https://www.supplychaindive.com/news/under-armour-continues-efforts-to-trim-skus-lead-times/875483/",
+        "summary": "Under Armour, which already cut its SKU count 25%, now aims to halve its assortment while using asset-light models and AI to improve its inventory mix and shorten lead times, and it ended the quarter with $1.1 billion in inventory, above planned sales needs. CEO Kevin Plank said the company is coordinating launches more closely with wholesale partners and sees AI speeding decisions and cutting repetitive work across the supply chain.",
+        "tieback": "As brands shrink owned assortment to protect working capital, retailers that want to keep breadth on the shelf have to source it through suppliers that ship direct, and the speed at which a retailer can onboard those vendors and their SKUs decides whether the extended aisle fills the gap."
+      },
+      {
+        "title": "Retailers brace for Black Friday after widespread tech outages",
+        "publisher": "Retail Dive",
+        "author": "Dani James",
+        "date": "2026-11-24",
+        "url": "https://www.retaildive.com/news/black-friday-retailers-tech-outages-ai/875541/",
+        "summary": "Retail Dive reports that retailers entered Cyber Week after weeks of outages at Microsoft, JPMorgan Chase, United Airlines and others, some tied to urgent patching of vulnerabilities found by AI tools, which breaks the usual holiday code freeze. Gartner's Brad Jashinsky said retailers cannot wait on AI-discovered vulnerabilities even during peak, and noted average retail IT budgets rose only 3.5% as CIOs balance AI investment against operations.",
+        "tieback": "Peak-season resilience now includes patching on short notice, so retailers with many point-to-point supplier integrations carry more outage and change risk than those running partner connectivity through a single managed network with monitoring and failover."
+      },
+      {
+        "title": "The Discovery-to-Transaction Layer: What Retailers Must Protect in AI Commerce",
+        "publisher": "California Management Review (UC Berkeley Haas)",
+        "author": "Mohamed Y. Amer",
+        "date": "2026-11-25",
+        "url": "https://cmr.berkeley.edu/2026/11/the-discovery-to-transaction-layer-what-retailers-must-protect-in-ai-commerce/",
+        "summary": "Amer argues retailers should treat AI discovery and the transaction as separable layers: participate in agent discovery to stay visible, but keep checkout, payment data and the customer relationship on their own infrastructure, citing OpenAI's retreat from native Instant Checkout, Walmart's lower in-chat conversion and Carrefour's redirect-to-own-checkout design. He gives three questions to answer before signing any ACP or UCP agreement (where the transaction completes, capacity to run both protocols, and which data assets become irrecoverable) and says the window to negotiate these terms is now.",
+        "tieback": "For retailers whose assortment is partly supplier-fulfilled, keeping the transaction on their own platform only pays off if the order then routes to the right supplier and confirms ship status automatically, so the operational layer behind checkout is part of the negotiating position."
+      },
+      {
+        "title": "Whose Side Is Your AI Shopping Agent On?",
+        "publisher": "Forbes",
+        "author": "Güney Yıldız",
+        "date": "2026-11-27",
+        "url": "https://www.forbes.com/sites/guneyyildiz/2026/11/27/whose-side-is-your-ai-shopping-agent-on/",
+        "summary": "Yıldız argues a shopping agent only levels the market if stores let it in, it stays loyal to the person who sent it, and it can tell evidence from paid promotion, and he frames Amazon's block on Meta's Muse as defense of a $200 billion retail media business. He cites Princeton research in which 61.2% of people chose sponsored products when a chatbot was told to steer them, versus 22.4% in search results, and notes that labeling barely reduced the effect, alongside the EU's proposed Digital Fairness Act requirements for agent transactions.",
+        "tieback": "If agents increasingly weigh verifiable attributes such as price, stock and delivery date over paid placement, retailers and suppliers compete on data accuracy, which favors programs that keep supplier inventory and ship-time data current rather than relying on sponsored visibility."
+      }
+    ]
+  },
+  {
     "date": "2026-11-23",
     "label": "Weekly: Week of Nov 16 to Nov 22, 2026",
     "articles": [
