@@ -1,5 +1,101 @@
 [
   {
+    "date": "2026-12-07",
+    "label": "Week of Nov 30 to Dec 6, 2026",
+    "articles": [
+      {
+        "title": "Cyber Monday raked in sales as shoppers sought out electronics",
+        "publisher": "Retail Dive",
+        "author": "Dani James",
+        "date": "2026-12-01",
+        "url": "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
+        "summary": "Adobe Analytics put U.S. Cyber Monday online spend at $15.6 billion, up 9.5% year over year, with AI-referred traffic to retail sites up 91% and converting 72% better than non-AI traffic. Salesforce data in the same piece found retailers with shopper agents on their sites saw order values up to 50% higher during Cyber Week.",
+        "tieback": "When AI-referred visitors convert this much better, every SKU an agent surfaces with a wrong stock count or ship date is lost high-intent demand, which puts real-time inventory and order visibility on supplier-fulfilled items in front of the peak-season revenue conversation."
+      },
+      {
+        "title": "AI power shoppers will remain scant in 2027, but that's not stopping retailers",
+        "publisher": "Retail Dive",
+        "author": "Nicole Silberstein",
+        "date": "2026-12-03",
+        "url": "https://www.retaildive.com/news/ai-power-shoppers-retail-strategy/876178/",
+        "summary": "Forrester's 2027 digital commerce predictions say only about 5% of consumers, mostly Gen Z, will hand full purchasing to autonomous agents, shifting commoditized and subscribe-and-save buying to agents that time price and purchase on their own. Even so, 57% of surveyed digital leaders are already prioritizing new commerce strategies, and Forrester expects some sellers to build agent-only offers while others opt out and double down on owned channels.",
+        "tieback": "Replenishment and commodity categories are where agents will buy first, and those categories are often extended through dropship, so retailers deciding how to be transactable on agents need supplier catalogs and inventory feeds that an agent can rely on without a human checking."
+      },
+      {
+        "title": "Destination XL joins Meta's Muse as shoppers shift to AI",
+        "publisher": "Retail Dive",
+        "author": "Nicole Silberstein",
+        "date": "2026-12-03",
+        "url": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/",
+        "summary": "DXL is connecting its product catalog, including pricing and availability, to Meta's Muse agent through Commercetools, limited to U.S. product discovery for now. Retail Dive notes Muse had about 10 million users by October with shopping as its top task, and that Walmart, Best Buy, Gap, Sephora and Ulta are partners while Amazon asked to be removed.",
+        "tieback": "Specialty retailers are now pushing catalog, price and availability into third-party agents as a traffic channel, which makes clean product data and accurate availability for the extended (supplier-fulfilled) assortment part of agent readiness, not just the owned inventory."
+      },
+      {
+        "title": "Pinterest enhances AI tools in time for the holidays",
+        "publisher": "Retail Dive",
+        "author": "Tatiana Walk-Morris",
+        "date": "2026-12-01",
+        "url": "https://www.retaildive.com/news/pinterest-ai-tools-holidays-wishlists-product-comparison-deals/875655/",
+        "summary": "Pinterest added a Compare tool inside its Pinterest Assistant that lines up similar products by price, availability and reviews, plus Wishlists that alert shoppers to price drops and back-in-stock items. The features run on Pinterest Intelligence, which combines first-party signals, visual understanding and purpose-built models, and build on its earlier where-to-buy links across multiple retailers.",
+        "tieback": "Side-by-side comparison and back-in-stock alerts reward the retailer whose availability data is current, so a retailer whose marketplace or dropship SKUs show stale stock loses the comparison before the shopper ever reaches its site."
+      },
+      {
+        "title": "Ahold Delhaize invests in several more AI businesses",
+        "publisher": "Grocery Dive",
+        "author": "Peyton Bigora",
+        "date": "2026-12-04",
+        "url": "https://www.grocerydive.com/news/ahold-delhaize-w23-global-AI-technology-investments/876412/",
+        "summary": "Through the W23 Global fund it shares with Tesco, Woolworths and others, Ahold Delhaize backed five AI companies focused entirely on back-end operations, including HappyRobot, whose agents confirm delivery slots, chase delayed loads and agree revised arrival times inside existing supply chain systems. The group also funded an AI audit platform, an agricultural supply-risk tool, an hourly-hiring platform and a product development platform.",
+        "tieback": "Large retailers are funding agents that automate routine supplier coordination such as confirmations and delay follow-ups, which only works when partner order and shipment status arrives in structured, timely form, the same automated EDI and status visibility a dropship program runs on."
+      },
+      {
+        "title": "Walmart's in-store Symbotic fulfillment system going live in 2027",
+        "publisher": "Supply Chain Dive",
+        "author": "Max Garland",
+        "date": "2026-12-01",
+        "url": "https://www.supplychaindive.com/news/walmarts-in-store-symbotic-fulfillment-system-going-live-in-2027/875874/",
+        "summary": "Symbotic's CEO said the first SymMicro system, which uses autonomous robots to move goods to pick stations in the back of Walmart stores for e-commerce orders, goes live in January, with a second six months later and about 100 a year expected after the next 20. The work supports a potential 400-store order and an expanded Walmart agreement that adds storage to more than 40 regional DCs for upstream e-commerce inventory.",
+        "tieback": "Walmart is pushing fulfillment speed down to the store level, which raises the bar for every node in the network, including supplier-shipped orders, and gives retailers a reason to route and measure dropship partners against the same delivery promises."
+      },
+      {
+        "title": "Kroger reports flat comps but says cost-cutting efforts are taking hold",
+        "publisher": "Grocery Dive",
+        "author": "Sam Silverstein",
+        "date": "2026-12-03",
+        "url": "https://www.grocerydive.com/news/kroger-earnings-third-quarter-2026-grocery-supermarkets/876291/",
+        "summary": "Kroger is ramping up a capability center in India to simplify above-store work using technology, AI and automation toward about $4 billion in annualized savings by 2029, while pushing suppliers to hold prices and running fewer promotions. The grocer also said more than 2 million customers have tried its AI shopping assistant, whose users build bigger baskets, and that e-commerce grew 16% in Q3.",
+        "tieback": "Cost programs that automate above-store work and tighten supplier terms put pressure on manual vendor onboarding and exception handling, which is the operational lever automated EDI and faster supplier setup address."
+      },
+      {
+        "title": "Agentic Commerce and Cart Construction",
+        "publisher": "Stratechery",
+        "author": "Ben Thompson",
+        "date": "2026-11-30",
+        "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+        "summary": "Thompson cites Stripe data showing Black Friday was the busiest agentic commerce day yet, with agentic spend nearly doubling week over week, and Shopify saying Shop app sales through AI agents were up about 3.3 times. He argues current definitions focus too much on the checkout and that the real value is a partner agent that works through a problem and then builds carts across many, often long-tail, retailers, many of which still block agents.",
+        "tieback": "If agents assemble multi-retailer carts from whoever can confirm price, stock and delivery, the retailer with the widest transactable assortment wins the cart, which favors rapid vendor onboarding and a transactable presence on LLMs and agents for the extended aisle."
+      },
+      {
+        "title": "AWS Is Rebuilding Enterprise Computing for AI Agents. Supply Chain Software Is Next.",
+        "publisher": "Logistics Viewpoints (ARC Advisory Group)",
+        "author": "Jim Frazer",
+        "date": "2026-12-05",
+        "url": "https://logisticsviewpoints.com/2026/12/05/aws-is-rebuilding-enterprise-computing-for-ai-agents-supply-chain-software-is-next/",
+        "summary": "ARC's Frazer reads AWS re:Invent announcements, including the Ergo open-weights model, DuckDB-powered Athena, the AWS Context knowledge graph exposed to agents through MCP, and the Greenlight policy-verification service, as infrastructure built for agents rather than human users. He argues the competitive metric becomes cost per resolved exception and that supply chain vendors who expose capabilities through interoperable interfaces will keep their position, while those relying on closed UIs risk becoming transactional plumbing.",
+        "tieback": "Retailers evaluating partner platforms will increasingly ask whether supplier, order and inventory data can be reached by agents through open interfaces such as MCP, which makes API-first integration and exception data a buying criterion rather than an IT detail."
+      },
+      {
+        "title": "Companies let AI decide without oversight in place",
+        "publisher": "CIO Dive",
+        "author": "Paige Gross",
+        "date": "2026-12-03",
+        "url": "https://www.ciodive.com/news/AI-making-decisions-without-oversight/876217/",
+        "summary": "A LawVu survey of 1,000 U.S. AI decision-makers found more than a third let AI act or decide without human approval, including negotiating contracts, approving spending and selecting vendors, yet fewer than half could produce a record of AI's role in those decisions. LawVu's COO recommends explicit limits on which decisions agents can take alone and a clear owner when actions go wrong.",
+        "tieback": "As agents start approving spend and choosing vendors, retailers will need an auditable trail of what was ordered, from which supplier and why, which raises the value of centralized supplier analytics and order records over scattered portals and email."
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "label": "Week of Nov 23 to Nov 29, 2026",
     "articles": [
