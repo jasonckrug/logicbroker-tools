@@ -1,5 +1,101 @@
 [
   {
+    "date": "2026-12-14",
+    "label": "Week of Dec 7 to Dec 13, 2026",
+    "articles": [
+      {
+        "title": "The Personal Agent Protocol Is Here. Many Brands Aren't Ready",
+        "publisher": "Forbes",
+        "author": "Ron Schmelzer",
+        "date": "2026-12-11",
+        "url": "https://www.forbes.com/sites/ronschmelzer/2026/12/11/the-personal-agent-protocol-is-here-many-brands-arent-ready/",
+        "summary": "Schmelzer argues that personal agents such as Meta's Muse, OpenAI's Dots and Anthropic's Claude Duet are arriving at retail sites built for humans, and that Sierra and Meta's Personal Agent Protocol lets a business publish a poppy.json file telling visiting agents which services they may use. Shopify stores now publish the file automatically, and the piece cites Adobe data showing AI-referred visitors converted 72% better on Cyber Monday.",
+        "tieback": "Retailers whose dropship and marketplace catalogs are not exposed through agent-readable standards risk being skipped, which makes accurate, real-time supplier inventory and a transactionable presence on LLMs and agents a near-term requirement rather than a pilot."
+      },
+      {
+        "title": "Walmart Sees Higher Conversion Rates From AI Shoppers and an Opening to Gain Share",
+        "publisher": "PYMNTS",
+        "author": "",
+        "date": "2026-12-08",
+        "url": "https://www.pymnts.com/news/retail/2026/walmart-sees-higher-conversion-rates-from-ai-shoppers-and-an-opening-to-gain-share/",
+        "summary": "Walmart Chief Growth Officer Seth Dallaire told the UBS conference that shoppers arriving through AI agents convert at higher rates than Walmart has historically seen, citing work with ChatGPT, Gemini, Meta's Muse and its own Sparky assistant. He framed Amazon's September block of Muse as an opportunity for Walmart to gain share.",
+        "tieback": "Walmart's open-agent stance rewards the retailer with the deepest assortment that agents can actually see and buy, which puts pressure on competitors to extend endless aisle through dropship suppliers with real-time order and inventory visibility."
+      },
+      {
+        "title": "Agentic Commerce Creates A New Reality For Banks & Payments Providers",
+        "publisher": "Forbes",
+        "author": "David Parker",
+        "date": "2026-12-08",
+        "url": "https://www.forbes.com/sites/davidparker/2026/12/08/agentic-commerce-creates-a-new--reality-for-banks--payments-providers/",
+        "summary": "Parker cites IDC projections that agentic shopping grows from 3% of U.S. retail digital commerce value in 2026 to 50% by 2033, and Accenture data showing 74% of consumers are open to agents handling commerce tasks but only 9% would let one shop autonomously. Only 14% of banks' fraud systems are fully trained on machine-initiated transactions, and Google's AP2 payments protocol has more than 60 backers.",
+        "tieback": "If agent-initiated orders face higher decline and fraud-review rates, the order data handed downstream to suppliers has to be clean and traceable, which favors programs with automated EDI and clear order status from checkout through supplier shipment."
+      },
+      {
+        "title": "Gen Z, millennials turn to AI shopping to lower holiday stress",
+        "publisher": "Retail Dive",
+        "author": "Tatiana Walk-Morris",
+        "date": "2026-12-08",
+        "url": "https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/",
+        "summary": "A Mastercard and Harris Poll survey of 9,034 U.S. adults found 53% of Gen Z and 59% of millennials expect AI to reduce their holiday shopping burden, and about four in 10 trust AI to handle all their gift buying. Two-thirds of all respondents want to approve a transaction before an agent spends their loyalty rewards, and 65% want agents to weigh quality and taste over lowest price.",
+        "tieback": "Agents told to optimize for quality and fit rather than price will favor retailers with complete product attributes and dependable delivery promises, so SKU onboarding speed and supplier content quality become ranking factors."
+      },
+      {
+        "title": "How AI is changing holiday shopping and product discovery",
+        "publisher": "CNBC",
+        "author": "",
+        "date": "2026-12-13",
+        "url": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+        "summary": "CNBC reports that AI is shifting shoppers from searching for specific products to broader shopping missions, a change experts say may favor large retailers over smaller ones while shoppers still make the final call. Lowe's said its Mylow assistant handled 2 million conversations over Black Friday weekend, and Macy's leadership plans to invest more in discoverability.",
+        "tieback": "Mission-based discovery rewards retailers that can answer a whole project or gift list from one assortment, which is a direct argument for widening range through dropship and 3P suppliers without adding inventory risk."
+      },
+      {
+        "title": "Nori launches an AI agent to help families manage their everyday lives",
+        "publisher": "TechCrunch",
+        "author": "Sarah Perez",
+        "date": "2026-12-08",
+        "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+        "summary": "Nori launched SuperNori, a $59.99-per-year agent on its Family Hub smart display that plans meals, sends grocery lists to Instacart, makes calls and completes purchases with approval, running on OpenAI and Google models. Nori says more than 200,000 families use its apps and it has sold about 10,000 devices.",
+        "tieback": "Household agents that route recurring purchases to whichever marketplace they integrate with show how routine replenishment volume can bypass a retailer's own site, raising the value of being integrated and in stock wherever agents shop."
+      },
+      {
+        "title": "Amazon tests robots in Texas that can assist delivery drivers",
+        "publisher": "Supply Chain Dive",
+        "author": "Max Garland",
+        "date": "2026-12-10",
+        "url": "https://www.supplychaindive.com/news/amazon-tests-robots-in-texas-that-can-assist-delivery-drivers/876815/",
+        "summary": "Amazon is piloting robots in Austin that carry packages from delivery vans to doorsteps alongside drivers, using technology from Rivr, the physical AI robotics firm it acquired this year. Amazon cautions the program is early, though Rivr's 2025 trial with Veho reported about 95% successful robot deliveries.",
+        "tieback": "Amazon keeps compressing last-mile cost and speed, which raises the delivery bar that every retailer's supplier-shipped orders are measured against and puts a premium on intelligent routing and supplier performance analytics."
+      },
+      {
+        "title": "How AI Is Reshaping the Consumer Purchase Journey",
+        "publisher": "BCG",
+        "author": "Lauren Taylor et al.",
+        "date": "2026-12-08",
+        "url": "https://www.bcg.com/publications/2026/how-consumers-use-ai-to-shop-and-buy",
+        "summary": "BCG's survey of about 13,000 consumers finds the share shopping with AI tripled to 31% in 2026, and 39% of AI users would let it make the purchase for them. Shoppers who consult AI before buying end up weighing more brands than they started with, which BCG says loosens brand lock-in and changes what brands must do to be chosen.",
+        "tieback": "When AI widens the consideration set, the retailer that can list more relevant brands quickly wins the comparison, so rapid vendor onboarding for dropship and 3P is a direct lever on agent-driven share."
+      },
+      {
+        "title": "AI agents obscure advertisers' view into customer journey data",
+        "publisher": "Retail Dive",
+        "author": "Peter Adams",
+        "date": "2026-12-08",
+        "url": "https://www.retaildive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data/876402/",
+        "summary": "An IAB and Advertiser Perceptions survey of 350 U.S. measurement leaders found 78% say agents make it harder to connect first interaction to purchase and 61% say AI platforms strip out or fail to share signals. Conversion data is holding up better (19% report signal loss) than search query data (39%).",
+        "tieback": "With the middle of the journey going dark, retailers will lean harder on what they can measure, conversion, fulfillment and supplier performance, which raises the value of order-level data across first-party and supplier-shipped orders."
+      },
+      {
+        "title": "The Four Trends Reshaping Retail In 2027",
+        "publisher": "Forbes",
+        "author": "Catherine Erdly",
+        "date": "2026-12-13",
+        "url": "https://www.forbes.com/sites/catherineerdly/2026/12/13/the-four-trends-reshaping-retail-in-2027/",
+        "summary": "Erdly names a trust recession, AI adoption, live shopping and online-to-store traffic as the trends that will shape 2027, citing FTI research that 74% of consumers say AI has made them more worried about scams even as most would trust AI with tasks like finding deals. She also cites Adobe's forecast of AI-driven retail traffic up 214% year over year for November and December.",
+        "tieback": "A trust recession makes order accuracy, honest availability and on-time delivery a brand issue, so retailers scaling dropship assortment need supplier compliance and real-time order visibility so extended aisle items do not erode trust."
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "label": "Week of Nov 30 to Dec 6, 2026",
     "articles": [
